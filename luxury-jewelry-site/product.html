@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product — Luxury Jewelry</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="C:\workbench\myproject\.git\goldprjact\luxury-jewelry-site\styles.css">
+</head>
+<body class="bg-cream text-dark">
+  <header class="py-3 container">
+    <a class="brand" href="index.html">YourStore<span class="brand-gold">.</span></a>
+  </header>
+
+  <main class="container my-4">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/ring-1.jpg" class="d-block w-100 rounded" alt="" loading="lazy">
+            </div>
+            <div class="carousel-item">
+              <img src="images/ring-1-detail.jpg" class="d-block w-100 rounded" alt="" loading="lazy">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <h1 class="h4">Solitaire Gold Ring</h1>
+        <p class="text-muted">SKU: R123</p>
+        <p class="h3 text-dark">$1,850</p>
+
+        <p class="lead">A timeless solitaire crafted in 18k gold. Perfect for engagements and anniversaries.</p>
+
+        <ul>
+          <li>Material: 18k Yellow Gold</li>
+          <li>Gemstone: 0.75ct Round Brilliant</li>
+          <li>Delivery: 2–3 weeks</li>
+        </ul>
+
+        <div class="mb-3">
+          <label class="form-label">Ring size</label>
+          <select class="form-select w-auto">
+            <option>6</option>
+            <option>7</option>
+            <option>8</option>
+          </select>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-dark btn-lg add-to-cart">Add to Cart</button>
+          <a class="btn btn-outline-gold btn-lg" href="contact.html">Request Customization</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
